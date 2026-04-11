@@ -722,6 +722,21 @@
 </footer>
 
 <script>
+  // FORÇAR AUTOPLAY NO iOS/SAFARI
+  const bgVideo = document.querySelector('.video-background video');
+  if (bgVideo) {
+    bgVideo.muted = true;
+    bgVideo.setAttribute('playsinline', '');
+    bgVideo.setAttribute('muted', '');
+    const playPromise = bgVideo.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => {
+        // Se bloqueado, tenta novamente no primeiro toque
+        document.addEventListener('touchstart', () => bgVideo.play(), { once: true });
+      });
+    }
+  }
+
   // NAV BACKGROUND ON SCROLL
   const nav = document.getElementById('navbar');
   const hero = document.querySelector('.hero');
