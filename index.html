@@ -108,13 +108,10 @@
     position: absolute; top: 0; left: 0; width: 100%; height: 100%;
     z-index: 0; overflow: hidden; pointer-events: none;
   }
-  .video-background iframe {
-    width: 100vw; height: 56.25vw; min-height: 120vh; min-width: 200vh;
-    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(1.35);
-  }
-  .ios-device .video-background { display: none; }
-  .ios-device .hero {
-    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 40%, #1c1c1e 100%);
+  .video-background video {
+    width: 100%; height: 100%;
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    object-fit: cover;
   }
   .hero-overlay {
     position: absolute; inset: 0; z-index: 1;
@@ -425,7 +422,9 @@
 <!-- HERO: YOUTUBE VIDEO BACKGROUND & FLOATING IMAGE -->
 <section class="hero">
   <div class="video-background">
-    <iframe src="https://www.youtube.com/embed/_-AS5DtDeqs?autoplay=1&mute=1&loop=1&playlist=_-AS5DtDeqs&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    <video autoplay muted loop playsinline preload="auto">
+      <source src="video.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="hero-overlay"></div>
 
@@ -723,10 +722,6 @@
 </footer>
 
 <script>
-  // DETECÇÃO DE iOS — fallback para vídeo de fundo
-  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
-  if (isIOS) document.documentElement.classList.add('ios-device');
-
   // NAV BACKGROUND ON SCROLL
   const nav = document.getElementById('navbar');
   const hero = document.querySelector('.hero');
