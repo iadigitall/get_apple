@@ -112,6 +112,10 @@
     width: 100vw; height: 56.25vw; min-height: 120vh; min-width: 200vh;
     position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(1.35);
   }
+  .ios-device .video-background { display: none; }
+  .ios-device .hero {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 40%, #1c1c1e 100%);
+  }
   .hero-overlay {
     position: absolute; inset: 0; z-index: 1;
     background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.7) 100%);
@@ -434,7 +438,7 @@
       <a href="https://wa.me/5561999999999" class="btn-primary">Comprar agora</a>
     </div>
   </div>
-  sd
+
   <div class="hero-image-wrapper reveal">
     <img src="https://support.apple.com/library/content/dam/edam/applecare/images/en_US/iphone/iphone-14-pro-max-colors.png" alt="iPhone 14 Pro Max Colors">
   </div>
@@ -719,6 +723,10 @@
 </footer>
 
 <script>
+  // DETECÇÃO DE iOS — fallback para vídeo de fundo
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  if (isIOS) document.documentElement.classList.add('ios-device');
+
   // NAV BACKGROUND ON SCROLL
   const nav = document.getElementById('navbar');
   const hero = document.querySelector('.hero');
