@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lord Tech: Venda e Assistência Técnica</title>
+<title>Merkado Mobile: Assistência Técnica e Acessórios</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -12,15 +12,15 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg-light: #f8f7f3;
+    --bg-light: #faf7fa;
     --bg-card: #ffffff;
-    --bg-dark: #0a0a0a;
-    --bg-dark-card: #1a1a1a;
-    --text-main: #16130d;
-    --text-muted: #7c7568;
-    --text-light: #f5f5f5;
+    --bg-dark: #120a14;
+    --bg-dark-card: #1e121f;
+    --text-main: #1a1420;
+    --text-muted: #7d7482;
+    --text-light: #f5f2f6;
     --accent: #2f6fed;
-    --orange: #d4af37;
+    --orange: #a6237e;
     --font-apple: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
     --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -70,11 +70,8 @@
   }
   nav.dark-mode .nav-links a, nav.dark-mode .nav-logo-text { color: var(--text-light); }
 
-  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-  .nav-logo-avatar {
-    width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
-    border: 1px solid rgba(212,175,55,0.4);
-  }
+  .nav-logo { display: flex; align-items: center; gap: 9px; text-decoration: none; }
+  .nav-logo-avatar { width: 26px; height: 26px; border-radius: 7px; object-fit: cover; }
   .nav-logo-text { font-size: 19px; font-weight: 700; color: var(--text-main); letter-spacing: -0.4px; transition: color 0.3s; }
 
   .nav-links { display: flex; gap: 32px; list-style: none; align-items: center; }
@@ -90,7 +87,7 @@
     font-weight: 600 !important; opacity: 1 !important;
     transition: all 0.3s !important;
   }
-  .btn-buy:hover { background: var(--orange); transform: scale(1.05); box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4); }
+  .btn-buy:hover { background: var(--orange); transform: scale(1.05); box-shadow: 0 4px 15px rgba(166, 35, 126, 0.4); }
   nav.dark-mode .btn-buy { background: white; color: black !important; }
   nav.dark-mode .btn-buy:hover { background: var(--orange); color: white !important; }
 
@@ -150,7 +147,7 @@
     font-size: 17px; font-weight: 600; text-decoration: none;
     transition: all 0.3s;
   }
-  .btn-primary:hover { transform: scale(1.03); background: var(--orange); color: white; box-shadow: 0 10px 30px rgba(212,175,55,0.3); }
+  .btn-primary:hover { transform: scale(1.03); background: var(--orange); color: white; box-shadow: 0 10px 30px rgba(166,35,126,0.3); }
   
   /* STORE SECTION (PRODUCT CARDS) */
   .store-section {
@@ -192,7 +189,7 @@
   .prod-info { text-align: center; z-index: 2; margin-bottom: 40px; }
   .prod-title { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 12px; }
   .prod-sub { font-size: 17px; color: var(--text-muted); font-weight: 500; margin-bottom: 20px; line-height: 1.4; }
-  .prod-price { font-size: 14px; font-weight: 600; color: var(--orange); display: inline-flex; align-items: center; gap: 6px; padding: 8px 20px; background: rgba(212,175,55,0.1); border-radius: 30px; transition: all 0.3s; }
+  .prod-price { font-size: 14px; font-weight: 600; color: var(--orange); display: inline-flex; align-items: center; gap: 6px; padding: 8px 20px; background: rgba(166,35,126,0.1); border-radius: 30px; transition: all 0.3s; }
   .prod-card:hover .prod-price { background: var(--orange); color: white; }
 
   .prod-img {
@@ -248,7 +245,7 @@
   
   .bento-item.large {
     grid-column: span 2; grid-row: span 2;
-    background: linear-gradient(rgba(10,10,10,0.55), rgba(10,10,10,0.88)), url('images/loja.webp');
+    background: linear-gradient(rgba(18,10,20,0.55), rgba(18,10,20,0.88)), url('images/loja.png');
     background-size: cover; background-position: center;
     transition: transform 0.5s var(--ease-out), box-shadow 0.5s var(--ease-out), background-size 0.7s var(--ease-out);
     color: white;
@@ -258,6 +255,7 @@
   .bento-item.large:hover {
     box-shadow: 0 40px 80px rgba(0,0,0,0.25);
     border-color: rgba(255,255,255,0.15);
+    background-size: 108%;
   }
   .bento-item.wide { 
     grid-column: span 2; 
@@ -267,10 +265,10 @@
   .bento-icon { 
     width: 48px; height: 48px; margin-bottom: 24px; color: var(--orange);
     display: flex; align-items: center; justify-content: center;
-    background: rgba(212,175,55,0.1); border-radius: 14px; padding: 12px;
+    background: rgba(166,35,126,0.1); border-radius: 14px; padding: 12px;
   }
   .bento-item.large .bento-icon {
-    background: rgba(212,175,55,0.15);
+    background: rgba(166,35,126,0.15);
   }
   .bento-icon svg { width: 100%; height: 100%; stroke-width: 2; }
   
@@ -284,7 +282,11 @@
   }
   .bento-item.large .bento-desc { color: #a1a1a6; font-size: 20px; font-weight: 500; }
   
-  .bento-item.large:hover { background-size: 108%; }
+  .bento-img-bg {
+    position: absolute; right: -40px; bottom: -40px; width: 75%; opacity: 0.1;
+    transition: all 0.7s var(--ease-out); filter: blur(3px); color: white;
+  }
+  .bento-item.large:hover .bento-img-bg { transform: scale(1.05) translate(-10px, -10px); opacity: 0.2; filter: blur(1px); }
 
   @media (max-width: 1024px) {
     .bento-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: minmax(300px, auto); gap: 20px; }
@@ -366,8 +368,8 @@
   footer { background: var(--bg-light); padding: 80px 40px 40px; color: var(--text-muted); font-size: 14px; border-top: 1px solid rgba(0,0,0,0.05); }
   .footer-content { max-width: 1400px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; border-bottom: 1px solid rgba(0,0,0,0.1); padding-bottom: 40px; margin-bottom: 20px; }
   .footer-brand { max-width: 350px; }
-  .footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; color: var(--text-main); }
-  .footer-logo img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(212,175,55,0.4); }
+  .footer-logo { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; color: var(--text-main); }
+  .footer-logo svg { width: 20px; color: var(--orange); }
   .footer-logo h3 { font-size: 18px; font-weight: 800; margin: 0; letter-spacing: -0.5px; }
   .footer-brand p { line-height: 1.6; margin-bottom: 12px; }
   .footer-links { display: flex; gap: 60px; flex-wrap: wrap; }
@@ -386,15 +388,15 @@
 
 <nav id="navbar" class="dark-mode">
   <a href="#" class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
-    <img src="images/logo_avatar.jpg" alt="Lord Tech" class="nav-logo-avatar">
-    <span class="nav-logo-text">Lord Tech</span>
+    <img src="images/logo_icon.png" alt="Merkado Mobile" class="nav-logo-avatar">
+    <span class="nav-logo-text">Merkado Mobile</span>
   </a>
   <ul class="nav-links">
-    <li><a href="#store">Produtos</a></li>
-    <li><a href="#bento">Serviços</a></li>
+    <li><a href="#store">Serviços</a></li>
+    <li><a href="#bento">Diferenciais</a></li>
     <li><a href="#reviews">Avaliações</a></li>
     <li><a href="#faq">FAQ</a></li>
-    <li><a href="https://wa.me/5561981347183" target="_blank" class="btn-buy">Chamar no WhatsApp</a></li>
+    <li><a href="https://wa.me/5561982290907" target="_blank" class="btn-buy">Chamar no WhatsApp</a></li>
   </ul>
 </nav>
 
@@ -408,12 +410,12 @@
   <div class="hero-overlay"></div>
 
   <div class="hero-content reveal-blur">
-    <div class="hero-badge">Nota 5.0 no Google · 11 anos de mercado</div>
-    <h1 class="hero-title">iPhone novo,<br>ou o seu como novo.</h1>
-    <h2 class="hero-subtitle">Venda e assistência técnica em iPhone, Android e Xiaomi.</h2>
-    <p class="hero-desc">Há 11 anos como referência em Brasília, com nota 5.0 no Google e loja física na Rodoviária do Plano Piloto.</p>
+    <div class="hero-badge">Garantia de 3 meses em todo serviço</div>
+    <h1 class="hero-title">Consertamos.<br>Melhoramos.</h1>
+    <h2 class="hero-subtitle">Assistência técnica e acessórios para o seu smartphone.</h2>
+    <p class="hero-desc">Preço justo, garantia de verdade e atendimento que vira cliente fiel. Fácil acesso na Rodoviária do Plano Piloto.</p>
     <div class="hero-links">
-      <a href="https://wa.me/5561981347183" class="btn-primary">Chamar no WhatsApp</a>
+      <a href="https://wa.me/5561982290907" class="btn-primary">Chamar no WhatsApp</a>
     </div>
   </div>
 </section>
@@ -422,30 +424,30 @@
 <section class="store-section" id="store">
   <div class="store-section-inner">
     <div class="section-head reveal">
-      <h2>Smartphones e assistência técnica.</h2>
-      <p>iPhone, Android e Xiaomi. Multimarcas, com procedência.</p>
+      <h2>Assistência técnica e acessórios.</h2>
+      <p>Multimarcas: Apple, Samsung, Xiaomi, Asus, Sony e mais.</p>
     </div>
 
     <div class="product-gallery">
-      <a href="https://wa.me/5561981347183" class="prod-card reveal" style="transition-delay: 0.1s;">
-        <div class="prod-info">
-          <h3 class="prod-title">Smartphones</h3>
-          <p class="prod-sub">iPhone, Android e Xiaomi, com procedência garantida.</p>
-          <span class="prod-price">Consultar estoque &gt;</span>
-        </div>
-        <div class="prod-img">
-          <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=800&auto=format&fit=crop" alt="Smartphone">
-        </div>
-      </a>
-
-      <a href="https://wa.me/5561981347183" class="prod-card reveal" style="transition-delay: 0.2s;">
+      <a href="https://wa.me/5561982290907" class="prod-card reveal" style="transition-delay: 0.1s;">
         <div class="prod-info">
           <h3 class="prod-title">Assistência Técnica</h3>
-          <p class="prod-sub">Todo tipo de reparo, com técnicos especializados.</p>
-          <span class="prod-price">Consultar estoque &gt;</span>
+          <p class="prod-sub">Consertos com preço justo e garantia de 3 meses.</p>
+          <span class="prod-price">Chamar no WhatsApp &gt;</span>
         </div>
         <div class="prod-img">
           <img src="https://images.unsplash.com/photo-1639776738932-956082f0b704?q=80&w=800&auto=format&fit=crop" alt="Assistência técnica de smartphone">
+        </div>
+      </a>
+
+      <a href="https://wa.me/5561982290907" class="prod-card reveal" style="transition-delay: 0.2s;">
+        <div class="prod-info">
+          <h3 class="prod-title">Acessórios</h3>
+          <p class="prod-sub">Capas, películas, carregadores e fones de qualidade.</p>
+          <span class="prod-price">Chamar no WhatsApp &gt;</span>
+        </div>
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1608156639585-b3a032ef9689?q=80&w=800&auto=format&fit=crop" alt="Acessórios para smartphone">
         </div>
       </a>
     </div>
@@ -456,7 +458,7 @@
 <section class="bento-section" id="bento">
   <div class="bento-section-inner">
     <div class="section-head reveal">
-      <h2>Compra, venda e conserto.<br>Tudo em um só lugar.</h2>
+      <h2>Consertamos. Melhoramos.<br>Surpreendemos.</h2>
     </div>
 
     <div class="bento-grid">
@@ -464,42 +466,42 @@
     <div class="bento-item large reveal">
       <div class="bento-content">
         <div class="bento-icon">
-          <!-- Ícone de Escudo/Coroa SVG Profissional -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 9 4 5 8 8 12 4 16 8 20 5 20 9"></polyline><path d="M4 9v3c0 6.5 8 9.5 8 9.5s8-3 8-9.5V9"></path></svg>
+          <!-- Ícone de Ferramenta SVG -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
         </div>
-        <h3 class="bento-title">5.0 no Google.<br>11 anos de referência.</h3>
-        <p class="bento-desc">Não é sorte, é rotina. Venda e assistência técnica com procedência, na Rodoviária do Plano Piloto.</p>
+        <h3 class="bento-title">Multimarca de verdade.</h3>
+        <p class="bento-desc">Apple, Samsung, Xiaomi, Asus, Sony e outras marcas, reparadas por técnicos especializados, na prática, todo dia.</p>
       </div>
     </div>
 
     <!-- Bloco Normal -->
     <div class="bento-item reveal" style="transition-delay: 0.1s;">
       <div class="bento-icon">
-        <!-- Ícone de Entrega SVG -->
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"></path><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><path d="M7 23l-4-4 4-4"></path><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+        <!-- Ícone de Etiqueta de Preço SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
       </div>
-      <h3 class="bento-title">Compre ou repare, sem sair de casa.</h3>
-      <p class="bento-desc">Entrega e retirada na loja. Você escolhe o jeito que for melhor pra você.</p>
+      <h3 class="bento-title">Preço justo, garantia de verdade.</h3>
+      <p class="bento-desc">Garantia de 3 meses em todo serviço, com peças de qualidade e preço honesto do começo ao fim.</p>
     </div>
 
     <!-- Bloco Normal -->
     <div class="bento-item reveal" style="transition-delay: 0.2s;">
       <div class="bento-icon">
-        <!-- Ícone de Camadas (multimarcas) SVG -->
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+        <!-- Ícone de Localização SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
       </div>
-      <h3 class="bento-title">Todas as marcas, um só lugar.</h3>
-      <p class="bento-desc">iPhone, Android e Xiaomi. Você não precisa procurar uma assistência diferente pra cada aparelho.</p>
+      <h3 class="bento-title">Fácil acesso, direto na Rodoviária.</h3>
+      <p class="bento-desc">A poucos passos do ônibus e do metrô, sem complicação pra chegar até aqui.</p>
     </div>
 
     <!-- Bloco Wide -->
     <div class="bento-item wide reveal">
       <div class="bento-icon">
-        <!-- Ícone de Ferramenta SVG -->
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+        <!-- Ícone de Sacola SVG -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
       </div>
-      <h3 class="bento-title">Assistência técnica especializada.</h3>
-      <p class="bento-desc">Todo tipo de reparo, direto com quem entende do assunto. Loja física na Rodoviária do Plano Piloto.</p>
+      <h3 class="bento-title">Acessórios pra todo tipo de smartphone.</h3>
+      <p class="bento-desc">Capas, películas, carregadores e fones. Tudo pensado pra proteger e melhorar o seu aparelho.</p>
     </div>
   </div>
   </div>
@@ -510,7 +512,7 @@
   <div class="reviews-section-inner">
     <div class="section-head reveal">
       <h2>Quem resolveu aqui, confiou.</h2>
-      <p>5.0 estrelas em 19 avaliações no Google.</p>
+      <p>Avaliações reais de quem já é cliente.</p>
     </div>
 
     <div class="reviews-grid">
@@ -519,7 +521,7 @@
           <div class="review-stars">★★★★★</div>
           <svg class="review-google" viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
         </div>
-        <p class="review-text">"Loja com ótima localização e segurança, funcionários bem educados e produtos de qualidade e preço baixo."</p>
+        <p class="review-text">"Atendimento super atencioso, resolveu meu problema com preço justo e rápido. Dão garantia dos serviços prestados. O mesmo reparo em outra loja saiu R$ 200 mais caro."</p>
         <div class="review-author">
           <img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?q=80&w=150&auto=format&fit=crop" class="author-img" alt="Cliente Feliz">
           <div class="author-info">
@@ -532,28 +534,13 @@
       <div class="review-card reveal" style="transition-delay: 0.1s;">
         <div class="review-header">
           <div class="review-stars">★★★★★</div>
-          <svg class="review-google" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <svg class="review-google" viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
         </div>
-        <p class="review-text">"Loja de excelência e qualidade, atendimento nota 10."</p>
+        <p class="review-text">"Há anos só compro meus produtos nesta loja. Sempre fui bem atendido, preços ótimos e até hoje nenhum produto deu defeito. Continuarei comprando e recomendando pra todos."</p>
         <div class="review-author">
           <img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?q=80&w=150&auto=format&fit=crop" class="author-img" alt="Cliente Satisfeito">
           <div class="author-info">
             <h4>Ricardo Alves</h4>
-            <p>via WhatsApp</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="review-card reveal" style="transition-delay: 0.2s;">
-        <div class="review-header">
-          <div class="review-stars">★★★★★</div>
-          <svg class="review-google" viewBox="0 0 24 24" fill="#4285F4"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
-        </div>
-        <p class="review-text">"Excelente loja! Ótima variedade de produtos, super competentes e honestos. Super indico!"</p>
-        <div class="review-author">
-          <img src="https://images.unsplash.com/photo-1601288496920-b6154fe3626a?q=80&w=150&auto=format&fit=crop" class="author-img" alt="Cliente Sorrindo">
-          <div class="author-info">
-            <h4>Thiago Nunes</h4>
             <p>Verificado no Google</p>
           </div>
         </div>
@@ -566,20 +553,20 @@
 <section class="gallery-section">
   <div class="gallery-section-inner">
     <div class="section-head reveal">
-      <h2>Aqui tem gente feliz com o celular resolvido.</h2>
+      <h2>Aqui tem gente feliz com o problema resolvido.</h2>
     </div>
     <div class="gallery-marquee-container">
       <div class="gallery-marquee">
         <!-- Bloco 1 -->
-        <div class="gallery-item"><img src="images/c1.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
-        <div class="gallery-item"><img src="images/c2.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
-        <div class="gallery-item"><img src="images/c3.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
-        <div class="gallery-item"><img src="images/c4.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1726690359537-eee80ac30c41?q=80&w=600&auto=format&fit=crop" alt="Cliente satisfeito segurando o celular"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1694057336527-fbc3e7c84890?q=80&w=600&auto=format&fit=crop" alt="Cliente feliz comemorando com o celular na mão"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1680339566629-3c1360364f31?q=80&w=600&auto=format&fit=crop" alt="Cliente sorrindo ao usar o celular"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1700190827480-d7e272138e14?q=80&w=600&auto=format&fit=crop" alt="Cliente animada com o celular na mão"></div>
         <!-- Bloco 2 (Clonado para garantir a rotação infinita contínua) -->
-        <div class="gallery-item"><img src="images/c1.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
-        <div class="gallery-item"><img src="images/c2.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
-        <div class="gallery-item"><img src="images/c3.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
-        <div class="gallery-item"><img src="images/c4.jpeg" alt="Cliente satisfeito com iPhone Lord Tech"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1726690359537-eee80ac30c41?q=80&w=600&auto=format&fit=crop" alt="Cliente satisfeito segurando o celular"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1694057336527-fbc3e7c84890?q=80&w=600&auto=format&fit=crop" alt="Cliente feliz comemorando com o celular na mão"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1680339566629-3c1360364f31?q=80&w=600&auto=format&fit=crop" alt="Cliente sorrindo ao usar o celular"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1700190827480-d7e272138e14?q=80&w=600&auto=format&fit=crop" alt="Cliente animada com o celular na mão"></div>
       </div>
     </div>
   </div>
@@ -595,31 +582,31 @@
 
     <div class="faq-item reveal">
       <button class="faq-q">1. Vocês atendem todas as marcas de celular? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-content">Sim, somos multimarcas. Atendemos iPhone, Android e Xiaomi, sempre com peças de qualidade.</div></div>
+      <div class="faq-a"><div class="faq-a-content">Sim, somos multimarcas. Atendemos Apple, Samsung, Xiaomi, Asus, Sony e outras marcas, sempre com peças de qualidade.</div></div>
     </div>
     <div class="faq-item reveal">
-      <button class="faq-q">2. Vocês vendem aparelhos, ou só fazem conserto? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-content">Fazemos os dois: venda de smartphones e assistência técnica completa, com todo tipo de reparo.</div></div>
+      <button class="faq-q">2. Vocês vendem acessórios, ou só fazem conserto? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-content">Fazemos os dois: acessórios (capas, películas, carregadores, fones) e assistência técnica especializada.</div></div>
     </div>
     <div class="faq-item reveal">
-      <button class="faq-q">3. Vocês fazem entrega? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-content">Sim, oferecemos entrega e também retirada na loja. Você escolhe o que for melhor.</div></div>
+      <button class="faq-q">3. Qual é a garantia dos serviços? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-content">3 meses de garantia em todo serviço prestado.</div></div>
     </div>
     <div class="faq-item reveal">
-      <button class="faq-q">4. Quais as formas de pagamento aceitas? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-content">Cartão de crédito, cartão de débito e pagamento por aproximação (NFC).</div></div>
+      <button class="faq-q">4. A que horas vocês abrem? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-content">Abrimos a partir das 7h. Consulte os horários completos direto no WhatsApp.</div></div>
     </div>
     <div class="faq-item reveal">
-      <button class="faq-q">5. Qual é a avaliação da loja no Google? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-content">5.0 estrelas em 19 avaliações. Clientes destacam o atendimento, a variedade de produtos e a honestidade da loja.</div></div>
+      <button class="faq-q">5. É fácil chegar até a loja? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-content">Sim, ficamos na Rodoviária do Plano Piloto, com fácil acesso por ônibus e metrô.</div></div>
     </div>
     <div class="faq-item reveal">
-      <button class="faq-q">6. A loja tem acessibilidade? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-content">Sim, temos entrada e estacionamento com acessibilidade para pessoas em cadeira de rodas.</div></div>
+      <button class="faq-q">6. Como faço pra tirar dúvidas ou pedir um orçamento? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-content">É só chamar no WhatsApp, (61) 98229-0907, ou passar direto na loja, na Rodoviária do Plano Piloto.</div></div>
     </div>
     <div class="faq-item reveal">
       <button class="faq-q">7. Onde fica a loja? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-content">Estação Rodoviária do Plano Piloto, Plataforma Superior, Loja 2, Brasília/DF. Chame no WhatsApp (61) 98134-7183.</div></div>
+      <div class="faq-a"><div class="faq-a-content">Estação Rodoviária do Plano Piloto, Plataforma E, Loja 20E, Brasília/DF.</div></div>
     </div>
   </div>
 </section>
@@ -628,10 +615,10 @@
 <section class="cta-section">
   <div class="cta-section-inner reveal">
     <h2 class="cta-title">Seu celular resolvido, sem enrolação.</h2>
-    <p class="cta-desc">11 anos de mercado, peças de qualidade e o atendimento que já rendeu 5.0 no Google.</p>
+    <p class="cta-desc">Preço justo, garantia de 3 meses e o atendimento que fideliza cliente há anos.</p>
     <div class="cta-buttons">
-      <a href="https://wa.me/5561981347183" class="btn-primary">Chamar no WhatsApp</a>
-      <a href="https://www.google.com/maps/place/Lord+Tech+Loja+de+celulares" target="_blank" class="btn-secondary">Ver onde a gente fica</a>
+      <a href="https://wa.me/5561982290907" class="btn-primary">Chamar no WhatsApp</a>
+      <a href="https://www.google.com/maps/place/Merkado+Mobile" target="_blank" class="btn-secondary">Ver onde a gente fica</a>
     </div>
   </div>
 </section>
@@ -641,39 +628,39 @@
   <div class="footer-content">
     <div class="footer-brand">
       <div class="footer-logo">
-        <img src="images/logo_avatar.jpg" alt="Lord Tech">
-        <h3>Lord Tech</h3>
+        <img src="images/logo_icon.png" alt="Merkado Mobile" style="width:28px;height:28px;border-radius:7px;object-fit:cover;">
+        <h3>Merkado Mobile</h3>
       </div>
-      <p>Venda e assistência técnica em iPhone, Android e Xiaomi. Referência em Brasília há 11 anos.</p>
-      <p><strong>Endereço:</strong><br>Estação Rodoviária do Plano Piloto<br>Plataforma Superior, Loja 2 - Brasília/DF</p>
+      <p>Consertamos. Melhoramos. Surpreendemos. Assistência técnica e acessórios em Brasília e região.</p>
+      <p><strong>Endereço:</strong><br>Estação Rodoviária do Plano Piloto<br>Plataforma E, Loja 20E - Brasília/DF</p>
     </div>
     <div class="footer-links">
       <div class="footer-col">
         <h4>A Loja</h4>
         <ul>
-          <li><a href="#store">Smartphones</a></li>
-          <li><a href="#bento">Assistência Técnica</a></li>
+          <li><a href="#store">Assistência Técnica</a></li>
+          <li><a href="#store">Acessórios</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Serviços</h4>
+        <h4>Diferenciais</h4>
         <ul>
-          <li><a href="#bento">Entrega e Retirada</a></li>
-          <li><a href="#bento">Reparo de Placa</a></li>
+          <li><a href="#bento">Garantia de 3 Meses</a></li>
+          <li><a href="#bento">Multimarcas</a></li>
           <li><a href="#faq">Dúvidas Frequentes</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Contato</h4>
         <ul>
-          <li><a href="https://instagram.com/lordttech">Instagram: @lordttech</a></li>
-          <li><a href="https://wa.me/5561981347183">WhatsApp: (61) 98134-7183</a></li>
+          <li><a href="https://www.instagram.com/merkadomobile/">Instagram: @merkadomobile</a></li>
+          <li><a href="https://wa.me/5561982290907">WhatsApp: (61) 98229-0907</a></li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>Lord Tech © 2026. Todos os direitos reservados.</p>
+    <p>Merkado Mobile © 2026. Todos os direitos reservados.</p>
     <p>Assistência técnica multimarcas. Não possuímos vínculo com as fabricantes representadas.</p>
   </div>
 </footer>
